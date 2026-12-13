@@ -1,47 +1,20 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&pause=1000&color=534AB7&center=true&vCenter=true&width=435&lines=Hi+I'm+Prashant+Pandey+%F0%9F%91%8B;Game+Developer+in+Unity;Web+Dev+with+HTML%2FCSS;Building+cool+stuff!" alt="Typing SVG" />
-</h1>
+# Hi, I'm Prashant Pandey 👋
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Prashant10&label=Profile+views&color=534AB7&style=flat" alt="profile views" />
+Flutter developer based in Kathmandu, Nepal.
+
+## About me
+- 📱 I build mobile apps with Flutter, using Bloc/Cubit for state management
+- ⚙️ I also build backends with Go and Django, and some Next.js
+- 🎮 Previously a Unity developer
+
+## Tech stack
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,go,django,nextjs,unity,cs,git" alt="Tech stack" />
 </p>
 
----
+## Featured project
+- [Task Manager](https://github.com/prashant8155/task_manager): offline Flutter task app with Cubit, Hive and tests
 
-### 🌐 Connect with me
-
-<p align="left">
-<a href="https://fb.com/prashant pandey" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" height="30" width="40" /></a>
-<a href="https://instagram.com/prashantpandey_10" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30" width="40" /></a>
-<a href="mailto:prashantpanday124@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" /></a>
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Prashant10&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Prashant10&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prashant10&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
----
-
-### 🛠️ Languages and Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,cs,unity" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Snake animation" />
-</p>
+## Contact
+- Email: [prashantpanday124@gmail.com](mailto:prashantpanday124@gmail.com)
+- Instagram: [prashantpandey_10](https://instagram.com/prashantpandey_10)
