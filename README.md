@@ -4,7 +4,7 @@ Flutter developer based in Kathmandu, Nepal.
 
 ## About me
 - 📱 I build mobile apps with Flutter, using Bloc/Cubit for state management
-- ⚙️ I also build backends with Go and Django, and some Next.js
+- ⚙️ I also build backends with Go 
 - 🎮 Previously a Unity developer
 
 ## Tech stack
